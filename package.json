@@ -1,0 +1,15 @@
+{
+  "name": "gedung-cy-fb-cloud-autoposter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "24/7 cloud GitHub Actions autoposter: Google Drive -> Facebook Page via Meta Graph API (no Zapier required).",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dry-run": "DRY_RUN=true node scripts/post_next_video.mjs",
+    "post": "node scripts/post_next_video.mjs",
+    "get-token": "node scripts/get_never_expiring_fb_token.mjs"
+  }
+}
