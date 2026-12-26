@@ -1,4 +1,4 @@
-﻿name: Auto-Post Facebook Video (Gedung CY)
+name: Auto-Post Facebook Video (Gedung CY)
 
 on:
   workflow_dispatch:
